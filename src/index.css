@@ -3,30 +3,21 @@
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-headline: "Manrope", sans-serif;
-
-  --color-primary: #002045;
-  --color-primary-light: #1a365d;
-  --color-secondary: #875200;
-  --color-accent: #a86a1c;
+  --font-display: "Manrope", sans-serif;
   
-  --breakpoint-container: 1200px;
+  --color-primary: #002045;
+  --color-secondary: #875200;
+  --color-surface: #f9f9ff;
+  --color-surface-container: #e7eeff;
 }
 
 @layer base {
   body {
-    @apply bg-[#faf9fd] text-[#1a1c1e] font-sans;
+    @apply font-sans bg-surface text-slate-900;
   }
   
   h1, h2, h3, h4, h5, h6 {
-    @apply font-headline font-bold;
+    @apply font-display text-primary;
   }
 }
 
-.hero-gradient {
-  background: linear-gradient(rgba(0, 32, 69, 0.8), rgba(0, 32, 69, 0.6));
-}
-
-.nav-link-active {
-  @apply text-accent border-b-2 border-accent;
-}
